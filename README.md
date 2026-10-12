@@ -13,6 +13,8 @@ TypeScript and Node.js examples for building AI applications with the **PowerTok
 | MiniMax chat | `MiniMax-M3` | [`chat/minimax_m3.ts`](chat/minimax_m3.ts) |
 | Qwen chat | `qwen3-max` | [`chat/qwen3_max.ts`](chat/qwen3_max.ts) |
 | GLM chat | `glm-5.2` | [`chat/glm_5_2.ts`](chat/glm_5_2.ts) |
+| Vidu Q4 preview image-to-video | `viduq4-preview` | [`video/viduq4_preview_image_to_video.ts`](video/viduq4_preview_image_to_video.ts) |
+| Vidu Q4 preview reference-to-video | `viduq4-preview` | [`video/viduq4_preview_reference_to_video.ts`](video/viduq4_preview_reference_to_video.ts) |
 
 ## Requirements
 
@@ -37,6 +39,9 @@ export POWERTOKENS_API_KEY=your_key
 npx tsx chat/minimax_m3.ts
 # or: npx tsx chat/qwen3_max.ts
 # or: npx tsx chat/glm_5_2.ts
+# video (Vidu native endpoints; submits a task and polls):
+# npx tsx video/viduq4_preview_image_to_video.ts
+# npx tsx video/viduq4_preview_reference_to_video.ts
 ```
 
 ```ts
@@ -111,7 +116,7 @@ No. One PowerTokens API key works for every model in the catalog, with no per-mo
 
 ### Does PowerTokens work with Claude Code or Codex?
 
-Yes. Besides OpenAI Chat Completions (`/v1/chat/completions`), PowerTokens serves the Anthropic Messages format (`/v1/messages`) used by Claude Code and the OpenAI Responses format (`/v1/responses`) used by Codex; GLM models are not available on the Responses path ([protocol guide](https://docs.powertokens.ai/en/ecosystem-tools/text-model-protocols?utm_source=github&utm_medium=readme&utm_campaign=faq)). The docs have setup guides for [Claude Code](https://docs.powertokens.ai/en/ecosystem-tools/claude-code?utm_source=github&utm_medium=readme&utm_campaign=faq), [opencode](https://docs.powertokens.ai/en/ecosystem-tools/opencode?utm_source=github&utm_medium=readme&utm_campaign=faq), [Kilo Code](https://docs.powertokens.ai/en/ecosystem-tools/kilo-code?utm_source=github&utm_medium=readme&utm_campaign=faq), [Hermes Agent](https://docs.powertokens.ai/en/ecosystem-tools/hermes-agent?utm_source=github&utm_medium=readme&utm_campaign=faq) and [OpenClaw](https://docs.powertokens.ai/en/ecosystem-tools/openclaw?utm_source=github&utm_medium=readme&utm_campaign=faq).
+Yes. Besides OpenAI Chat Completions (`/v1/chat/completions`), PowerTokens serves the Anthropic Messages format (`/v1/messages`) used by Claude Code and the OpenAI Responses format (`/v1/responses`) used by Codex; GLM models are not available on the Responses path ([protocol guide](https://docs.powertokens.ai/en/ecosystem-tools/text-model-protocols?utm_source=github&utm_medium=readme&utm_campaign=faq)). The docs have setup guides for [Claude Code](https://docs.powertokens.ai/en/ecosystem-tools/claude-code?utm_source=github&utm_medium=readme&utm_campaign=faq), [opencode](https://docs.powertokens.ai/en/ecosystem-tools/opencode?utm_source=github&utm_medium=readme&utm_campaign=faq), [Kilo Code](https://docs.powertokens.ai/en/ecosystem-tools/kilo-code?utm_source=github&utm_medium=readme&utm_campaign=faq), [Hermes Agent](https://docs.powertokens.ai/en/ecosystem-tools/hermes-agent?utm_source=github&utm_medium=readme&utm_campaign=faq), [OpenClaw](https://docs.powertokens.ai/en/ecosystem-tools/openclaw?utm_source=github&utm_medium=readme&utm_campaign=faq) and [WorkBuddy](https://docs.powertokens.ai/en/ecosystem-tools/workbuddy?utm_source=github&utm_medium=readme&utm_campaign=faq). For apps and the terminal, see also [Vercel AI SDK](https://docs.powertokens.ai/en/guides/vercel-ai-sdk?utm_source=github&utm_medium=readme&utm_campaign=faq) and [PowerTokens CLI](https://docs.powertokens.ai/en/guides/powertokens-cli?utm_source=github&utm_medium=readme&utm_campaign=faq).
 
 ### How do I pay for PowerTokens?
 
@@ -129,6 +134,7 @@ Add Credits on the Billing page with a credit card or PayPal; no Chinese bank ac
 - Documentation: [docs.powertokens.ai](https://docs.powertokens.ai/?utm_source=github&utm_medium=readme&utm_campaign=sdk-typescript)
 - Model catalog: [Models](https://www.powertokens.ai/en/models?utm_source=github&utm_medium=readme&utm_campaign=sdk-typescript)
 - API keys: [API keys](https://www.powertokens.ai/en/api-keys?utm_source=github&utm_medium=readme&utm_campaign=sdk-typescript)
+- [Vercel AI SDK](https://docs.powertokens.ai/en/guides/vercel-ai-sdk?utm_source=github&utm_medium=readme&utm_campaign=sdk-typescript) · [PowerTokens CLI](https://docs.powertokens.ai/en/guides/powertokens-cli?utm_source=github&utm_medium=readme&utm_campaign=sdk-typescript) · [WorkBuddy](https://docs.powertokens.ai/en/ecosystem-tools/workbuddy?utm_source=github&utm_medium=readme&utm_campaign=sdk-typescript) · [Goose provider](integrations/goose/)
 - Discord: https://discord.gg/JtgtRdhJVS
 
 **Start building** — [powertokens.ai](https://www.powertokens.ai/?utm_source=github&utm_medium=readme&utm_campaign=sdk-typescript). New-user bonus Credits are offered only while a promotion is running; otherwise add Credits on the Billing page.
