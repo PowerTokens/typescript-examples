@@ -11,6 +11,7 @@ TypeScript and Node.js examples for building AI applications with the **PowerTok
 | Example | Model | Path |
 |---------|-------|------|
 | MiniMax chat | `MiniMax-M3` | [`chat/minimax_m3.ts`](chat/minimax_m3.ts) |
+| MiniMax M3.1 Flash chat | `MiniMax-M3.1-Flash` | [`chat/minimax_m3_1_flash.ts`](chat/minimax_m3_1_flash.ts) |
 | Qwen chat | `qwen3-max` | [`chat/qwen3_max.ts`](chat/qwen3_max.ts) |
 | GLM chat | `glm-5.2` | [`chat/glm_5_2.ts`](chat/glm_5_2.ts) |
 | Vidu Q4 preview image-to-video | `viduq4-preview` | [`video/viduq4_preview_image_to_video.ts`](video/viduq4_preview_image_to_video.ts) |
@@ -37,6 +38,7 @@ Base URL for OpenAI-compatible SDKs: `https://api.powertokens.ai/v1`
 ```bash
 export POWERTOKENS_API_KEY=your_key
 npx tsx chat/minimax_m3.ts
+# or: npx tsx chat/minimax_m3_1_flash.ts
 # or: npx tsx chat/qwen3_max.ts
 # or: npx tsx chat/glm_5_2.ts
 # video (Vidu native endpoints; submits a task and polls):
@@ -85,7 +87,7 @@ https://api.powertokens.ai/v1
 Example model ids (always confirm in the live catalog):
 
 - GLM: `glm-5.2`
-- MiniMax: `MiniMax-M3`
+- MiniMax: `MiniMax-M3`, `MiniMax-M3.1-Flash` (docs; 1M context)
 - DeepSeek: `deepseek-v3-2-251201`
 
 ```ts
