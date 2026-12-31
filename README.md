@@ -2,7 +2,7 @@
 
 TypeScript and Node.js examples for building AI applications with the **PowerTokens unified AI API**.
 
-**Unified API for Chinese AI models, plus Claude, GPT and Gemini — no Chinese account required.** OpenAI-compatible.
+**Unified API for Chinese AI models, plus Claude, GPT and Gemini — pay as you go, no phone number required.** OpenAI-compatible.
 
 [Get started](https://www.powertokens.ai/?utm_source=github&utm_medium=readme&utm_campaign=sdk-typescript) · [Docs](https://docs.powertokens.ai/en/guides/api-key-and-model-call?utm_source=github&utm_medium=readme&utm_campaign=sdk-typescript) · [Models](https://www.powertokens.ai/en/models?utm_source=github&utm_medium=readme&utm_campaign=sdk-typescript)
 
@@ -68,13 +68,13 @@ console.log(resp.choices[0].message.content);
 
 Create an API key in the [dashboard](https://www.powertokens.ai/en/api-keys?utm_source=github&utm_medium=readme&utm_campaign=sdk-typescript).
 
-Need a key? [Create one](https://www.powertokens.ai/api-keys?utm_source=github&utm_medium=readme&utm_campaign=typescript-examples) · [Top up](https://www.powertokens.ai/billing?utm_source=github&utm_medium=readme&utm_campaign=typescript-examples). International cards and PayPal are supported; no phone number is required, and one key works across all models.
+Need a key? [Create one](https://www.powertokens.ai/api-keys?utm_source=github&utm_medium=readme&utm_campaign=typescript-examples) · [Top up](https://www.powertokens.ai/billing?utm_source=github&utm_medium=readme&utm_campaign=typescript-examples). Pay as you go. International cards and PayPal are supported; no phone number is required, and one key works across all models.
 
 ## FAQ (common search questions)
 
-### How do I call Qwen API without a Chinese account?
+### How do I call the Qwen API?
 
-Use PowerTokens as an OpenAI-compatible gateway: set `baseURL` to `https://api.powertokens.ai/v1`, use your PowerTokens API key, and pick a Qwen model id from the catalog (for example `qwen3-max`). You do **not** need a phone number or an Alibaba account.
+Use PowerTokens as an OpenAI-compatible gateway: set `baseURL` to `https://api.powertokens.ai/v1`, use your PowerTokens API key, and pick a Qwen model id from the catalog (for example `qwen3-max`). You do **not** need a phone number.
 
 - Code: [`chat/qwen3_max.ts`](chat/qwen3_max.ts)
 - Docs: [Quickstart](https://docs.powertokens.ai/en/guides/powertokens-quickstart?utm_source=github&utm_medium=readme&utm_campaign=sdk-typescript-faq)
@@ -108,7 +108,7 @@ const resp = await client.chat.completions.create({
 
 ### PowerTokens vs OpenRouter for China-origin models?
 
-Both can be OpenAI-compatible gateways. PowerTokens provides China-origin model families (Qwen, GLM, MiniMax, DeepSeek, Seed, video stacks) and overseas models such as Claude, GPT and Gemini, with **no Chinese mainland account** required and one unified key. Use the [model catalog](https://www.powertokens.ai/en/models?utm_source=github&utm_medium=readme&utm_campaign=sdk-typescript-faq) for current ids and pricing; see also [awesome-chinese-model-apis](https://github.com/PowerTokens/awesome-chinese-model-apis) for a neutral gateway comparison.
+Both can be OpenAI-compatible gateways. PowerTokens provides China-origin model families (Qwen, GLM, MiniMax, DeepSeek, Seed, video stacks) and overseas models such as Claude, GPT and Gemini, with **no phone number** required and one unified key. Use the [model catalog](https://www.powertokens.ai/en/models?utm_source=github&utm_medium=readme&utm_campaign=sdk-typescript-faq) for current ids and pricing; see also [awesome-chinese-model-apis](https://github.com/PowerTokens/awesome-chinese-model-apis) for a neutral gateway comparison.
 
 ### How do I call DeepSeek V3.2 with the OpenAI Node.js SDK?
 
@@ -124,13 +124,13 @@ Yes. Besides OpenAI Chat Completions (`/v1/chat/completions`), PowerTokens serve
 
 ### How do I pay for PowerTokens?
 
-Add Credits on the Billing page with a credit card or PayPal; no Chinese bank account or payment app is needed. See the [quickstart](https://docs.powertokens.ai/en/guides/powertokens-quickstart?utm_source=github&utm_medium=readme&utm_campaign=faq).
+Pay as you go. Top up credits with a credit card or PayPal. No subscription required. See the [quickstart](https://docs.powertokens.ai/en/guides/powertokens-quickstart?utm_source=github&utm_medium=readme&utm_campaign=faq).
 
 ## Why PowerTokens
 
 - One API: video, image, audio, and LLM model families
 - OpenAI-compatible: reuse familiar OpenAI SDK patterns
-- No Chinese mainland account required
+- Pay as you go, no phone number required
 
 ## Useful links
 
