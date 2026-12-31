@@ -74,7 +74,7 @@ Need a key? [Create one](https://www.powertokens.ai/api-keys?utm_source=github&u
 
 ### How do I call Qwen API without a Chinese account?
 
-Use PowerTokens as an OpenAI-compatible gateway: set `baseURL` to `https://api.powertokens.ai/v1`, use your PowerTokens API key, and pick a Qwen model id from the catalog (for example `qwen3-max`). You do **not** need a mainland China phone / Alibaba account.
+Use PowerTokens as an OpenAI-compatible gateway: set `baseURL` to `https://api.powertokens.ai/v1`, use your PowerTokens API key, and pick a Qwen model id from the catalog (for example `qwen3-max`). You do **not** need a phone number or an Alibaba account.
 
 - Code: [`chat/qwen3_max.ts`](chat/qwen3_max.ts)
 - Docs: [Quickstart](https://docs.powertokens.ai/en/guides/powertokens-quickstart?utm_source=github&utm_medium=readme&utm_campaign=sdk-typescript-faq)
