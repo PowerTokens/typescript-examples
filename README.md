@@ -106,7 +106,7 @@ const resp = await client.chat.completions.create({
 - Docs: [API key and model call](https://docs.powertokens.ai/en/guides/api-key-and-model-call?utm_source=github&utm_medium=readme&utm_campaign=sdk-typescript-faq)
 - Protocols: [Text model protocols](https://docs.powertokens.ai/en/ecosystem-tools/text-model-protocols?utm_source=github&utm_medium=readme&utm_campaign=sdk-typescript-faq)
 
-### PowerTokens vs OpenRouter for China-origin models?
+### PowerTokens vs OpenRouter?
 
 Both can be OpenAI-compatible gateways. PowerTokens provides China-origin model families (Qwen, GLM, MiniMax, DeepSeek, Seed, video stacks) and overseas models such as Claude, GPT and Gemini, with **no phone number** required and one unified key. Use the [model catalog](https://www.powertokens.ai/en/models?utm_source=github&utm_medium=readme&utm_campaign=sdk-typescript-faq) for current ids and pricing; see also [awesome-chinese-model-apis](https://github.com/PowerTokens/awesome-chinese-model-apis) for a neutral gateway comparison.
 
