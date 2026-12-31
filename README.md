@@ -2,7 +2,7 @@
 
 TypeScript and Node.js examples for building AI applications with the **PowerTokens unified AI API**.
 
-**Unified API for Chinese AI models — no Chinese account required.** OpenAI-compatible.
+**Unified API for Chinese AI models, plus Claude, GPT and Gemini — no Chinese account required.** OpenAI-compatible.
 
 [Get started](https://www.powertokens.ai/?utm_source=github&utm_medium=readme&utm_campaign=sdk-typescript) · [Docs](https://docs.powertokens.ai/en/guides/api-key-and-model-call?utm_source=github&utm_medium=readme&utm_campaign=sdk-typescript) · [Models](https://www.powertokens.ai/en/models?utm_source=github&utm_medium=readme&utm_campaign=sdk-typescript)
 
@@ -108,7 +108,7 @@ const resp = await client.chat.completions.create({
 
 ### PowerTokens vs OpenRouter for China-origin models?
 
-Both can be OpenAI-compatible gateways. PowerTokens focuses on **China-origin model families** (Qwen, GLM, MiniMax, DeepSeek, Seed, video stacks) with **no Chinese mainland account** required and one unified key. Use the [model catalog](https://www.powertokens.ai/en/models?utm_source=github&utm_medium=readme&utm_campaign=sdk-typescript-faq) for current ids and pricing; see also [awesome-chinese-model-apis](https://github.com/PowerTokens/awesome-chinese-model-apis) for a neutral gateway comparison.
+Both can be OpenAI-compatible gateways. PowerTokens provides China-origin model families (Qwen, GLM, MiniMax, DeepSeek, Seed, video stacks) and overseas models such as Claude, GPT and Gemini, with **no Chinese mainland account** required and one unified key. Use the [model catalog](https://www.powertokens.ai/en/models?utm_source=github&utm_medium=readme&utm_campaign=sdk-typescript-faq) for current ids and pricing; see also [awesome-chinese-model-apis](https://github.com/PowerTokens/awesome-chinese-model-apis) for a neutral gateway comparison.
 
 ### How do I call DeepSeek V3.2 with the OpenAI Node.js SDK?
 
